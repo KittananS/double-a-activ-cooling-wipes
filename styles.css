@@ -642,7 +642,9 @@ button {
 .lifestyle-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 1.4rem;
+  gap: 1.6rem;
+  max-width: 980px;
+  margin-inline: auto;
 }
 .lifestyle-card {
   position: relative;
@@ -673,7 +675,7 @@ button {
 .lifestyle-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 52%, rgba(0, 32, 96, 0.84) 100%);
+  background: linear-gradient(180deg, transparent 58%, rgba(0, 32, 96, 0.80) 100%);
   pointer-events: none;
 }
 .lifestyle-overlay.wide-scrim {
@@ -1557,7 +1559,7 @@ button {
 .track-banner {
   position: relative;
   background-size: cover;
-  background-position: center 22%;
+  background-position: center;
   padding: 6.2rem 0;
   color: var(--white);
   text-align: center;
@@ -1565,7 +1567,7 @@ button {
 .track-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(0, 43, 127, 0.78) 0%, rgba(0, 68, 235, 0.62) 55%, rgba(0, 114, 206, 0.52) 100%);
+  background: linear-gradient(135deg, rgba(0, 43, 127, 0.84) 0%, rgba(0, 68, 235, 0.70) 55%, rgba(0, 174, 239, 0.56) 100%);
 }
 .track-inner {
   position: relative;
