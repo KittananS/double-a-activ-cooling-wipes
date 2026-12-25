@@ -673,11 +673,11 @@ button {
 .lifestyle-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 42%, rgba(0, 26, 77, 0.84) 100%);
+  background: linear-gradient(180deg, transparent 52%, rgba(0, 32, 96, 0.84) 100%);
   pointer-events: none;
 }
 .lifestyle-overlay.wide-scrim {
-  background: linear-gradient(180deg, rgba(0, 26, 77, 0.04) 28%, rgba(0, 26, 77, 0.82) 100%);
+  background: linear-gradient(180deg, rgba(0, 32, 96, 0.04) 40%, rgba(0, 32, 96, 0.84) 100%);
 }
 .lifestyle-caption {
   position: absolute;
@@ -1557,7 +1557,7 @@ button {
 .track-banner {
   position: relative;
   background-size: cover;
-  background-position: center 20%;
+  background-position: center 22%;
   padding: 6.2rem 0;
   color: var(--white);
   text-align: center;
@@ -1565,7 +1565,7 @@ button {
 .track-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(0, 43, 127, 0.78) 0%, rgba(0, 68, 235, 0.58) 55%, rgba(0, 174, 239, 0.45) 100%);
+  background: linear-gradient(135deg, rgba(0, 43, 127, 0.78) 0%, rgba(0, 68, 235, 0.62) 55%, rgba(0, 114, 206, 0.52) 100%);
 }
 .track-inner {
   position: relative;
