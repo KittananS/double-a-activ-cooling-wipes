@@ -179,7 +179,7 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     68: {
       pct: 100,
-      text: 'Double A Care Activ — 23 × 68 cm (ยาวกว่าทั่วไป 3.4 เท่า)',
+      text: 'Double A Care Activ Cooling Wipes — 23 × 68 cm (ยาวกว่าทั่วไป 3.4 เท่า)',
       short: '68 cm',
       dim: '230 × 680 mm',
       use: 'คล้องคอ + เช็ดตัว + พันข้อมือ ครบจบในแผ่นเดียว',
@@ -333,13 +333,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const skuInfo = {
     sachet: {
       img: 'assets/sachet-3d.webp',
-      name: 'ซองเดี่ยว (Sachet — 1 แผ่น)',
+      name: 'Double A Care Activ Cooling Wipes — ซองเดี่ยว (1 แผ่น)',
       meta: 'รหัส 2CAD-WI-CW-CN-001 · Barcode: 8858741768596 · 230 × 680 mm',
       price: '39.- บาท',
     },
     box: {
       img: 'assets/box-3d.webp',
-      name: 'กล่อง 5 แพ็ก (Box Set — 5 แผ่น)',
+      name: 'Double A Care Activ Cooling Wipes — กล่อง 5 แพ็ก (5 แผ่น)',
       meta: 'Barcode: 8858741768602 · 5 ซอง/กล่อง · 12 กล่อง/ลัง (เฉลี่ย 30.-/ซอง)',
       price: '150.- บาท',
     },
