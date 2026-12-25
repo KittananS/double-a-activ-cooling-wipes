@@ -162,6 +162,7 @@ document.addEventListener('DOMContentLoaded', () => {
     20: {
       pct: (20 / 68) * 100,
       text: 'ทิชชูทั่วไป 20 cm',
+      short: '20 cm',
       dim: 'ประมาณ 150 × 200 mm',
       use: 'เช็ดหน้า / เช็ดมือเท่านั้น (คล้องคอไม่ได้)',
       mat: 'ผ้าทั่วไป / บางแบรนด์มีโพลีเอสเตอร์',
@@ -170,6 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
     60: {
       pct: (60 / 68) * 100,
       text: 'ทิชชูเย็นทั่วไป 60 cm (ค่าเฉลี่ยตลาด)',
+      short: '60 cm',
       dim: 'ประมาณ 200 × 600 mm',
       use: 'คล้องคอได้สั้นกว่า / ปลายสั้นกว่า 8 cm',
       mat: 'Blended Polyester (ส่วนใหญ่ไม่ย่อยสลาย)',
@@ -178,6 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
     68: {
       pct: 100,
       text: 'Double A Care Activ — 23 × 68 cm (ยาวกว่าทั่วไป 3.4 เท่า)',
+      short: '68 cm',
       dim: '230 × 680 mm',
       use: 'คล้องคอ + เช็ดตัว + พันข้อมือ ครบจบในแผ่นเดียว',
       mat: '100% Viscose ย่อยสลายได้เอง (TÜV)',
@@ -187,6 +190,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const sizeTabs = document.querySelectorAll('.size-tab');
   const rulerFill = document.getElementById('rulerFill');
   const rulerText = document.getElementById('rulerText');
+  const rulerTextShort = document.getElementById('rulerTextShort');
+  const rulerCaptionMobile = document.getElementById('rulerCaptionMobile');
   const rsDim = document.getElementById('rsDim');
   const rsUse = document.getElementById('rsUse');
   const rsMat = document.getElementById('rsMat');
@@ -204,6 +209,8 @@ document.addEventListener('DOMContentLoaded', () => {
       rulerFill.classList.remove('is-small', 'is-mid');
       if (d.cls) rulerFill.classList.add(d.cls);
       rulerText.textContent = d.text;
+      if (rulerTextShort) rulerTextShort.textContent = d.short;
+      if (rulerCaptionMobile) rulerCaptionMobile.textContent = d.text;
       rsDim.textContent = d.dim;
       rsUse.textContent = d.use;
       rsMat.textContent = d.mat;
